@@ -45,7 +45,7 @@ EBIS is a research runtime for causal discovery, evidence-backed decision suppor
 
 ## Related Project
 
-[**AKE Runtime**](https://github.com/nayan9572/ake-runtime) is maintained separately. AKE provides architecture-knowledge and workbook-verification tooling and uses an EBIS workbook as a reference dataset. Integration is a future direction, not present coupling.
+[**AKE Runtime**](https://github.com/nayan9572/AKE-Runtime) is maintained separately. AKE provides architecture-knowledge and workbook-verification tooling and uses an EBIS workbook as a reference dataset. Integration is a future direction, not present coupling.
 
 ## Roadmap
 
